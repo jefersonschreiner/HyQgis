@@ -1,0 +1,87 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "Codigo": 2549002,
+    "Nome": "CURITIBA",
+    "TipoEstacao": "Pluviométrica",
+    "TipoEstacaoCodigo": 2,
+    "Operando": "Não",
+    "Latitude": -25.4167,
+    "Longitude": -49.3,
+    "Altitude": 945,
+    "AreaDrenagem": null,
+    "Rio": "",
+    "UF": "PARANÁ",
+    "Municipio": "CURITIBA",
+    "Bacia": "RIO PARANÁ",
+    "SubBacia": "RIOS PARANÁ,IGUAÇU E OUTROS",
+    "ResponsavelSigla": "ANA",
+    "OperadoraSigla": "ANA",
+    "EstacaoTelemetrica": "Não",
+    "PluviometroConvencionalInicio": -1041379200000,
+    "PluviometroConvencionalFim": 320716800000,
+    "DataAlteracao": 1272412800000
+   },
+   "geometry": {
+    "x": -49.299999999999955,
+    "y": -25.416699999999935
+   }
+  },
+  {
+   "attributes": {
+    "Codigo": 2549006,
+    "Nome": "CURITIBA",
+    "TipoEstacao": "Pluviométrica",
+    "TipoEstacaoCodigo": 2,
+    "Operando": "Não",
+    "Latitude": -25.4333,
+    "Longitude": -49.2667,
+    "Altitude": 924,
+    "AreaDrenagem": null,
+    "Rio": "",
+    "UF": "PARANÁ",
+    "Municipio": "CURITIBA",
+    "Bacia": "RIO PARANÁ",
+    "SubBacia": "RIOS PARANÁ,IGUAÇU E OUTROS",
+    "ResponsavelSigla": "ANA",
+    "OperadoraSigla": "ANA",
+    "EstacaoTelemetrica": "Não",
+    "PluviometroConvencionalInicio": -2556057600000,
+    "PluviometroConvencionalFim": 1038700800000,
+    "DataAlteracao": 1504483200000
+   },
+   "geometry": {
+    "x": -49.26669999999996,
+    "y": -25.433299999999974
+   }
+  },
+  {
+   "attributes": {
+    "Codigo": 65000910,
+    "Nome": "RIO CURRALINHO",
+    "TipoEstacao": "Fluviométrica",
+    "TipoEstacaoCodigo": 1,
+    "Operando": "Não",
+    "Latitude": -25.4339,
+    "Longitude": -49.1394,
+    "Altitude": null,
+    "AreaDrenagem": null,
+    "Rio": "RIO CURRALINHO",
+    "UF": "PARANÁ",
+    "Municipio": "PIRAQUARA",
+    "Bacia": "RIO PARANÁ",
+    "SubBacia": "RIOS PARANÁ,IGUAÇU E OUTROS",
+    "ResponsavelSigla": "IAT-PR",
+    "OperadoraSigla": "IAT-PR",
+    "EstacaoTelemetrica": "Não",
+    "DataAlteracao": 1725926400000
+   },
+   "geometry": {
+    "x": -49.139399999999966,
+    "y": -25.433899999999937
+   }
+  }
+ ],
+ "exceededTransferLimit": true
+}

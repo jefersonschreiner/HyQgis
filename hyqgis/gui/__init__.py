@@ -1,0 +1,1 @@
+"""Diálogos e docks (Qt)."""

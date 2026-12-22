@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+01_DATA/**/*.tif
+01_DATA/**/*.gpkg
+*.zip

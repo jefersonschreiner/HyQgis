@@ -1,0 +1,14 @@
+[general]
+name=HyQgis
+qgisMinimumVersion=3.34
+supportsQt6=True
+description=Ferramentas para estudos hidrológicos, hidráulicos e confecção de mapas.
+about=Plugin modular: cálculo em hyqgis/core (sem dependência do QGIS), algoritmos expostos via Processing (hyqgis/proc), interface em hyqgis/gui e rotinas de layout em hyqgis/maps.
+version=0.0.1
+author=Jeferson
+email=a-definir@example.com
+repository=a-definir
+tracker=a-definir
+experimental=True
+category=Analysis
+tags=hydrology,hydraulics,watershed,maps
